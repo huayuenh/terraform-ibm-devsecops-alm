@@ -14,6 +14,7 @@ module "devsecops_da" {
   app_repo_existing_url                           = var.app_repo_existing_url
   app_repo_git_token_secret_crn                   = var.app_repo_git_token_secret_crn
   app_repo_git_token_secret_name                  = var.app_repo_git_token_secret_name
+  app_repo_name                                   = var.app_repo_name
   app_repo_secret_group                           = var.app_repo_secret_group
   authorization_policy_creation                   = var.authorization_policy_creation
   autostart                                       = var.autostart

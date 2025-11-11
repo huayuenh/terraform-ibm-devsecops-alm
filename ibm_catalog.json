@@ -607,6 +607,13 @@
               "required": false
             },
             {
+              "key": "app_repo_name",
+              "type": "string",
+              "default_value": "",
+              "description": "The repository name.",
+              "required": true
+            },
+            {
               "key": "app_repo_secret_group",
               "type": "string",
               "default_value": "",
@@ -2816,6 +2823,13 @@
               "default_value": "",
               "description": "Name of the Git token secret in the secret provider used for accessing the sample (or bring your own) application repository.",
               "required": false
+            },
+            {
+              "key": "app_repo_name",
+              "type": "string",
+              "default_value": "",
+              "description": "The repository name.",
+              "required": true
             },
             {
               "key": "app_repo_secret_group",

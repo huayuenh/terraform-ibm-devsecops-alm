@@ -76,6 +76,12 @@ variable "app_repo_git_token_secret_name" {
   default     = ""
 }
 
+variable "app_repo_name" {
+  type        = string
+  description = "The repository name."
+  default     = ""
+}
+
 variable "app_repo_secret_group" {
   type        = string
   description = "Secret group for the App repository secret. Defaults to the value set in `sm_secret_group` if not set. Only used with `Secrets Manager`."
